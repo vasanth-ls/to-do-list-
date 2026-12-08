@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            To- do -list
+        </title>
+        <style>
+            body{
+                font-family: Arial, Helvetica, sans-serif;
+                background-color: #f5f5f5;
+                padding: 30px;
+            }
+            h1{
+                color: royalblue;
+
+            }
+            .container{
+                width: 350px;
+                
+                margin: 30px;
+                
+            }
+            .form{
+                border: 2px solid gray;
+                padding: 15px;
+                background-color: white;
+            }
+            .form input{
+                width: 100%;
+                padding: 8px;
+                margin-bottom: 10px;
+                box-sizing: border-box;
+            }
+            .form select{
+                width: 100%;
+                padding: 8px;
+                margin-bottom: 10px;
+                box-sizing: border-box;
+                
+
+            }
+            .gender{
+                margin-bottom: 10px;
+            }
+            /* this line working has width auto na actually naa form ku input alreay 100% set pannom so div gender input ku 100% vauam athunala thani thani line la male and female print aguam because athu 100% ella ya athunala iepppo radio ku nu oru widht athu podaom na single a amel and female vanthudhuam auto use  */
+            .gender input{
+                width: auto;
+            }
+            #save{
+                width: 100%;
+                padding: 10px;
+                background-color: #72d6ad;
+                border: none;
+                cursor: pointer;
+
+            }
+            table{
+                margin: 20px;
+                border: 1px solid green;
+                background-color: white;
+                /* initially parent table width 90% edhutom */
+                width: 90%;
+            }
+            th,td{
+                border: 1px solid green;
+                padding: 10px;
+                text-align: center;
+            }
+            th{
+                background-color: #ddd;
+            }
+            .deletes{
+                background-color: red;
+                color: white;
+                padding: 5px;
+                border-radius: 20px;
+            }
+            .deletes:hover{
+                background-color: black;
+            }
+
+        </style>
+    </head>
+    <body style="text-align: center;">
+        <h1 style="text-align: center;">STUDENT DETAILS TASK</h1>
+        <div class="container">
+            <h2>STUDENT FORM</h2>
+            <div class="form">
+                <input type="text" placeholder="Enter the name" id="name">
+                <br>
+
+                <input type="number" placeholder="Enter the age  " id="number">
+                <br>
+                <!-- <div>why gender have i am div means becuase generder has two values male ane femae the parent node has generder i have gender has parent node -->
+
+
+                <div class="gender">
+                    Gender:
+                    <input type="radio" name="gender" value="male">Male
+                    <input type="radio" name="gender" value="female">Female
+
+
+
+                </div>
+                <!-- selection option  -->
+                 <select class="select" id="course">
+
+
+                   <option value="">Select the Courses:</option>
+
+                   <option>Select the Courses:</option>
+                   <option>HTML</option>
+                   <option>JAVASCRIPT</option>
+                   <option>REACT JS </option>
+                   <option>ANGULAR JS</option>
+                 </select><br>
+                 <input type="text" placeholder="Enter the Email id" id="email"><br>
+                 <button   id="save" >Save</button>
+
+
+
+
+            </div>
+        </div>
+        <!-- veliya eiruka table ku onnu na add panra table usinghtml css -->
+         <table>
+            <thead>
+                <!-- row create pannniyachu then value heading row la add panna vendiyatha -->
+
+                <tr>
+                    <!-- th na heading cell -->
+                    <th>NAME</th>
+                    <th>AGE</th>
+                    <th>COURSES</th>
+                    <th>GENDER</th>
+                    <th>EMAIL</th>
+                    <th>ACTION</th>
+
+                </tr>
+
+            </thead>
+            <tbody id="container1">
+
+            </tbody>
+         </table>
+    </body>
+</html>
+<script src="scrip.js"></script>
